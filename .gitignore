@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# miscellaneous
+.coverage*
+htmlcov/
+coverage.xml
+
+best_model_checkpoint.pth
